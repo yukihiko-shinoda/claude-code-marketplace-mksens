@@ -11,4 +11,4 @@ permissions:
 
 jobs:
   call-workflow-lint:
-    uses: yukihiko-shinoda/reusable-workflow-invoke-lint-lint/.github/workflows/workflow.yml@0966c64de69c044585bbdca96980a8393c761829  # v1.0.0
+    uses: yukihiko-shinoda/reusable-workflow-invoke-lint-lint/.github/workflows/workflow.yml@c687e684da81bf5ef696ec2331bace75196dead5  # v1.1.1
