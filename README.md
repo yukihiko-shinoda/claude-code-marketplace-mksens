@@ -82,8 +82,11 @@ claude plugin install git@mksens
 ```
 
 ```console
-/git:commit
+/git:commit [--ask-comments]
 ```
+
+Before committing, it adds a code comment at each spot that needs an explanation, without asking by
+default. With `--ask-comments`, it asks which of those comments to add first.
 
 ### How do I remove this marketplace?
 
